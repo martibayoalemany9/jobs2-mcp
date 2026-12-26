@@ -1,5 +1,6 @@
 # jobs2-mcp
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/martibayoalemany9/jobs2-mcp)](https://m8ven.ai/mcp/martibayoalemany9/jobs2-mcp?s=readme)
 [![mcptry](https://mcptry.com/badge/eu.graphai/jobs2)](https://mcptry.com/servers/eu.graphai/jobs2)
 
 Authenticated [Model Context Protocol](https://modelcontextprotocol.io) server for [jobs2.graphai.eu](https://jobs2.graphai.eu). Compatible with **Grok**, **OpenAI Codex**, Claude, Cursor, and any Streamable HTTP or stdio MCP client.
