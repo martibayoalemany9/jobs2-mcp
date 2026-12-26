@@ -1,5 +1,6 @@
 # jobs2-mcp
 
+[![Toolpulse seal](https://toolpulse.avanciq.com/seal/eu-graphai-jobs2-b261f6.svg)](https://toolpulse.avanciq.com/api/seal/eu-graphai-jobs2-b261f6)
 [![Status on L’Atlas](https://latlas.dev/badge/statut/mcp/eu.graphai/jobs2.svg?lang=en)](https://latlas.dev/en/mcp/eu.graphai/jobs2)
 [![M8ven Score](https://m8ven.ai/badge/mcp/martibayoalemany9/jobs2-mcp)](https://m8ven.ai/mcp/martibayoalemany9/jobs2-mcp?s=readme)
 [![mcptry](https://mcptry.com/badge/eu.graphai/jobs2)](https://mcptry.com/servers/eu.graphai/jobs2)
